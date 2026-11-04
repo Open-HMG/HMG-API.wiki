@@ -7,9 +7,6 @@ off or removed. In the repository:
 - `docs/mod-reference.md`: the full `mod.json` reference by topic. Already have a
   Gen5W package? `tools/mod-draft.py` drafts a `mod.json` from it so you can offer a
   mod alongside it.
-- [`docs/hook-points.md`](https://github.com/VysseCodes/HMG-API/blob/main/docs/hook-points.md):
-  every hook point your hooks can use (by app, with what each one is in the car's code)
-  and which cars have it.
 - `mods/examples/`: working examples (hooks, a background service, a side panel
   page with readings, a test mod using buttons, projection and commands).
 - `docs/vehicle-commands.md`: the car commands and their limits.
