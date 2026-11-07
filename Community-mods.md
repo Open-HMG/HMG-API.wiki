@@ -23,9 +23,9 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 | Cars | tcc803x head units |
 | HMG-API | \>=1.0.0 |
 | License | AGPL-3.0 |
-| Repository | <https://github.com/VysseCodes/HMG-API/tree/main/mods/adb> |
-| Download | [adb-1.0.0.zip](<https://github.com/VysseCodes/HMG-API/releases/download/v1.0.0-beta.6/adb-1.0.0.zip>) |
-| SHA-256 | `19ed4040ec0150a770ee2db1980b489901708da9f37e30090edeae00f980da87` |
+| Repository | <https://github.com/Open-HMG/HMG-API/tree/main/mods/adb> |
+| Download | [adb-1.0.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/adb-1.0.0.zip>) |
+| SHA-256 | `e5ff1bcaf300f8b39debb877098e5b46d01235c497ee0551a5f7ba0dd095fe01` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
 ## NEMESIS in the app menu
@@ -39,9 +39,9 @@ Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
 | Cars | any car HMG-API supports |
 | HMG-API | \>=0.1.0 |
 | License | AGPL-3.0 |
-| Repository | <https://github.com/VysseCodes/HMG-API/tree/main/mods/examples/nemesis-shortcut> |
-| Download | [nemesis-shortcut-1.1.0.zip](<https://github.com/VysseCodes/HMG-API/releases/download/v1.0.0-beta.6/nemesis-shortcut-1.1.0.zip>) |
-| SHA-256 | `6d5a1058f92aa152cf163c23488f63af19ec822bd8d5d1083c8b84fa690d47b4` |
+| Repository | <https://github.com/Open-HMG/HMG-API/tree/main/mods/examples/nemesis-shortcut> |
+| Download | [nemesis-shortcut-1.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/nemesis-shortcut-1.1.0.zip>) |
+| SHA-256 | `44b35831370faa87d2b561fe246878da61edff9bef5b957f1c2b3866417c4816` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
 ## Wireless CarPlay \+ Android Auto
@@ -55,9 +55,9 @@ Wireless CarPlay and Android Auto on the head unit's hotspot, with turn-by-turn 
 | Cars | CVEV, NEEV, NEEV23 · USA · 260507 · needs hmgapi.wifi; CVEV, NEEV · CAN · 260206 · needs hmgapi.wifi |
 | HMG-API | \>=1.0.0 |
 | License | AGPL-3.0 |
-| Repository | <https://github.com/VysseCodes/HMG-API/tree/main/mods/wireless-carplay-aa> |
-| Download | [wireless-carplay-aa-2.1.0.zip](<https://github.com/VysseCodes/HMG-API/releases/download/v1.0.0-beta.6/wireless-carplay-aa-2.1.0.zip>) |
-| SHA-256 | `f4e17de5d3e9dc89c2f538cb237603a2ce91480959e4881e161d90fe2f2fa826` |
+| Repository | <https://github.com/Open-HMG/HMG-API/tree/main/mods/wireless-carplay-aa> |
+| Download | [wireless-carplay-aa-2.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/wireless-carplay-aa-2.1.0.zip>) |
+| SHA-256 | `07c0baee50362bb3b5ac7aafa6a46c39938479497ec28531c6f74ee3a2698446` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
 ## Adding your mod
