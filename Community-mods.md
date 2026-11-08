@@ -55,7 +55,7 @@ Wireless CarPlay and Android Auto on the head unit's hotspot, with turn-by-turn 
 | Cars | CVEV, NEEV, NEEV23 · USA · 260507 · needs hmgapi.wifi; CVEV, NEEV · CAN · 260206 · needs hmgapi.wifi |
 | HMG-API | \>=1.0.0 |
 | License | AGPL-3.0 |
-| Repository | <https://github.com/Open-HMG/hmgapi-wireless-carplay-aa> |
+| Repository | <https://github.com/Open-HMG/hmgapi-wireless-cp-aa> |
 | Download | [wireless-carplay-aa-2.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/wireless-carplay-aa-2.1.0.zip>) |
 | SHA-256 | `07c0baee50362bb3b5ac7aafa6a46c39938479497ec28531c6f74ee3a2698446` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
