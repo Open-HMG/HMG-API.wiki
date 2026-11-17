@@ -28,6 +28,22 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 | SHA-256 | `e5ff1bcaf300f8b39debb877098e5b46d01235c497ee0551a5f7ba0dd095fe01` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
+## CarPlay Keys
+
+MAP, NAV and MEDIA open the CarPlay screen, NEMESIS Manager or the HMG-API app you pick for each, from the car's screens and inside CarPlay, or stay the car's own \(Off\). Hold a button for the car's own screen. Three presses of NAV within 1.5 s each open NEMESIS Manager.
+
+| | |
+|---|---|
+| By | DeFlight, LLC |
+| Version | 1.4.0 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.0.0 |
+| License | MIT |
+| Repository | <https://github.com/DeFlight/hmgapi-carplay-keys> |
+| Download | [carplay-keys-1.4.0.zip](<https://github.com/DeFlight/hmgapi-carplay-keys/releases/download/v1.4.0/carplay-keys-v1.4.0.zip>) |
+| SHA-256 | `09a68fa632cb657ea23415a6577586f45a520dc86239adc5e716524fd488cb88` |
+| Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
+
 ## NEMESIS in the app menu
 
 Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
