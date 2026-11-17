@@ -44,6 +44,22 @@ MAP, NAV and MEDIA open the CarPlay screen, NEMESIS Manager or the HMG-API app y
 | SHA-256 | `09a68fa632cb657ea23415a6577586f45a520dc86239adc5e716524fd488cb88` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
+## Comfort & Startup
+
+Automatic multi-tier cold-start seat & steering wheel warming, summer seat ventilation, passenger/rear seat policies, and instant startup notice dismissal across cold boots and QuickBoot wakes.
+
+| | |
+|---|---|
+| By | lemoyneiv |
+| Version | 1.1.1 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.0.0 |
+| License | AGPL-3.0 |
+| Repository | <https://github.com/lemoyneiv/hmgapi-comfort> |
+| Download | [hmgapi-comfort-1.1.1.zip](<https://github.com/lemoyneiv/hmgapi-comfort/releases/download/v1.1.1/hmgapi-comfort-v1.1.1.zip>) |
+| SHA-256 | `4127162bb713083a610ccd21fd89041d0b66e0f2aad8121b3dd482e1e6da5551` |
+| Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
+
 ## NEMESIS in the app menu
 
 Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
