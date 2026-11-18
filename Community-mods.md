@@ -28,22 +28,6 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 | SHA-256 | `e5ff1bcaf300f8b39debb877098e5b46d01235c497ee0551a5f7ba0dd095fe01` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
-## CarPlay Keys
-
-MAP, NAV, MEDIA and the steering wheel's MODE open the CarPlay screen, media key, NEMESIS Manager or the HMG-API app you pick for each, or stay the car's own \(Off\). Hold a button for the car's own press. Adds CarPlay Play/Pause, Next Track and Previous Track to the car's star \(★\) button choices. Set it up from the CarPlay Keys tile in the app menu. Three presses of NAV within 1.5 s each open NEMESIS Manager.
-
-| | |
-|---|---|
-| By | DeFlight, LLC |
-| Version | 1.5.0 |
-| Cars | any car HMG-API supports |
-| HMG-API | \>=1.0.0 |
-| License | MIT |
-| Repository | <https://github.com/DeFlight/hmgapi-carplay-keys> |
-| Download | [carplay-keys-1.5.0.zip](<https://github.com/DeFlight/hmgapi-carplay-keys/releases/download/V1.5.0/carplay-keys-v1.5.0.zip>) |
-| SHA-256 | `6bc2bd37118eefd9e37f1bd20035097eb5ff39665703c98d4e220fdc8dfd6446` |
-| Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
-
 ## Comfort & Startup
 
 Automatic multi-tier cold-start seat & steering wheel warming, summer seat ventilation, passenger/rear seat policies, and instant startup notice dismissal across cold boots and QuickBoot wakes.
@@ -59,6 +43,22 @@ Automatic multi-tier cold-start seat & steering wheel warming, summer seat venti
 | Download | [hmgapi-comfort-1.1.1.zip](<https://github.com/lemoyneiv/hmgapi-comfort/releases/download/v1.1.1/hmgapi-comfort-v1.1.1.zip>) |
 | SHA-256 | `4127162bb713083a610ccd21fd89041d0b66e0f2aad8121b3dd482e1e6da5551` |
 | Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
+
+## Gen5W Button Mapper
+
+Choose what each button's press and hold do: a CarPlay screen or media key, a car screen or any app on the car, the car's Home or Back, or Default \(what the car does\). MAP, NAV, MEDIA, RADIO, PHONE, SETUP, HOME, SEEK, TUNE, MODE, CALL, VOICE, MUTE, POI, CONNECT and the ☆ ★ buttons, whichever the car has. CarPlay choices work only while a phone is connected; otherwise the button does what the car does. Set it up from the Button Mapper tile in the app menu. Each of the car's profiles \(Profile 1, Profile 2, Guest\) has its own buttons and they switch with the car. Three presses of NAV within 1.5 s each still open NEMESIS Manager.
+
+| | |
+|---|---|
+| By | DeFlight, LLC |
+| Version | 1.0.0 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.0.0 |
+| License | MIT |
+| Repository | <https://github.com/DeFlight/hmgapi-gen5w-button-mapper> |
+| Download | [gen5w-button-mapper-1.0.0.zip](<https://github.com/DeFlight/hmgapi-gen5w-button-mapper/releases/download/V1.0.0/gen5w-button-mapper-v1.0.0.zip>) |
+| SHA-256 | `8b96917e9054501a789b8f6a4a0f1bb3f73681493a77dc23984df41520ca6d8e` |
+| Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
 ## NEMESIS in the app menu
 
