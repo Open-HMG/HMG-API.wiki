@@ -30,18 +30,18 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 
 ## CarPlay Keys
 
-MAP, NAV and MEDIA open the CarPlay screen, NEMESIS Manager or the HMG-API app you pick for each, from the car's screens and inside CarPlay, or stay the car's own \(Off\). Hold a button for the car's own screen. Three presses of NAV within 1.5 s each open NEMESIS Manager.
+MAP, NAV, MEDIA and the steering wheel's MODE open the CarPlay screen, media key, NEMESIS Manager or the HMG-API app you pick for each, or stay the car's own \(Off\). Hold a button for the car's own press. Adds CarPlay Play/Pause, Next Track and Previous Track to the car's star \(★\) button choices. Set it up from the CarPlay Keys tile in the app menu. Three presses of NAV within 1.5 s each open NEMESIS Manager.
 
 | | |
 |---|---|
 | By | DeFlight, LLC |
-| Version | 1.4.0 |
+| Version | 1.5.0 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.0.0 |
 | License | MIT |
 | Repository | <https://github.com/DeFlight/hmgapi-carplay-keys> |
-| Download | [carplay-keys-1.4.0.zip](<https://github.com/DeFlight/hmgapi-carplay-keys/releases/download/v1.4.0/carplay-keys-v1.4.0.zip>) |
-| SHA-256 | `09a68fa632cb657ea23415a6577586f45a520dc86239adc5e716524fd488cb88` |
+| Download | [carplay-keys-1.5.0.zip](<https://github.com/DeFlight/hmgapi-carplay-keys/releases/download/V1.5.0/carplay-keys-v1.5.0.zip>) |
+| SHA-256 | `6bc2bd37118eefd9e37f1bd20035097eb5ff39665703c98d4e220fdc8dfd6446` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
 ## Comfort & Startup
