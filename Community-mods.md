@@ -30,18 +30,18 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 
 ## Comfort & Startup
 
-Automatic multi-tier cold-start seat & steering wheel warming, summer seat ventilation, passenger/rear seat policies, and instant startup notice dismissal across cold boots and QuickBoot wakes.
+Automatic multi-tier cold-start seat & steering wheel warming, summer seat ventilation, Metric \(°C\) & Imperial \(°F\) vehicle unit support, automatic front-passenger occupancy & late-boarding detection, trim-aware seat option detection, rear seat policies, and startup notice dismissal.
 
 | | |
 |---|---|
 | By | lemoyneiv |
-| Version | 1.1.1 |
+| Version | 1.1.8 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.0.0 |
 | License | AGPL-3.0 |
 | Repository | <https://github.com/lemoyneiv/hmgapi-comfort> |
-| Download | [hmgapi-comfort-1.1.1.zip](<https://github.com/lemoyneiv/hmgapi-comfort/releases/download/v1.1.1/hmgapi-comfort-v1.1.1.zip>) |
-| SHA-256 | `4127162bb713083a610ccd21fd89041d0b66e0f2aad8121b3dd482e1e6da5551` |
+| Download | [hmgapi-comfort-1.1.8.zip](<https://github.com/lemoyneiv/hmgapi-comfort/releases/download/v1.1.8/hmgapi-comfort-v1.1.8.zip>) |
+| SHA-256 | `80496cd34e42f43577f07498442e7e287f85bd407cf5e5cf867d930a63fa2e05` |
 | Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
 
 ## Gen5W Button Mapper
