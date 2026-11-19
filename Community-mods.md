@@ -76,6 +76,22 @@ Removes the right-hand split screen and its slide-out tab from every screen. To 
 | SHA-256 | `7b320396ab6d6bea2caa4b0769b67c3096c3a10efb221f3810584348aa0fefc3` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
+## Home Screen Tile Manager
+
+Show or hide stock system apps and mod packages on the Gen5W home screen and menu editor while leaving blank spaces intact, collapse empty spaces on demand, launch stock Edit Home Icons, and automatically back up and restore hidden tiles.
+
+| | |
+|---|---|
+| By | lemoyneiv |
+| Version | 1.0.7 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.0.0 |
+| License | AGPL-3.0 |
+| Repository | <https://github.com/lemoyneiv/hmgapi-tile-manager> |
+| Download | [hmgapi-tile-manager-1.0.7.zip](<https://github.com/lemoyneiv/hmgapi-tile-manager/releases/download/v1.0.7/hmgapi-tile-manager-v1.0.7.zip>) |
+| SHA-256 | `2f5329152d874fedee9a9c537cc141e6f8f31a5653458fc01a684161f6ad4ea2` |
+| Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
+
 ## NEMESIS in the app menu
 
 Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
