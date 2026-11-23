@@ -62,18 +62,18 @@ Choose what each button's press and hold do: a CarPlay screen or media key, a ca
 
 ## Gen5W Split Screen Blocker
 
-Removes the right-hand split screen and its slide-out tab from every screen. To turn it off: in HMG-API, open Mods, pick Gen5W Split Screen Blocker, switch it off and tap Apply changes. The split screen comes back at the next screen change, even if HMG-API shows Restart needed. To turn it back on: switch it on, tap Apply changes, then tap Restart unit. Works only on Ioniq 6 USA 260507 software; on any other software it changes nothing.
+Removes the right-hand split screen and its slide-out tab from every screen. To turn it off: in HMG-API, open Mods, pick Gen5W Split Screen Blocker, switch it off and tap Apply changes. The split screen comes back at the next screen change, even if HMG-API shows Restart needed. To turn it back on: switch it on, tap Apply changes, then tap Restart unit. Runs only on the software builds it was checked on \(Ioniq 6 and Kia US 260507\); on any other build it changes nothing.
 
 | | |
 |---|---|
 | By | DeFlight, LLC |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.0.0 |
 | License | MIT |
 | Repository | <https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker> |
-| Download | [gen5w-split-screen-blocker-1.0.0.zip](<https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker/releases/download/V1.0.0/gen5w-split-screen-blocker-v1.0.0.zip>) |
-| SHA-256 | `7b320396ab6d6bea2caa4b0769b67c3096c3a10efb221f3810584348aa0fefc3` |
+| Download | [gen5w-split-screen-blocker-1.1.0.zip](<https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker/releases/download/V1.1.0/gen5w-split-screen-blocker-v1.1.0.zip>) |
+| SHA-256 | `3007871421620156475d958bc926353e15f86789508e21b41fa64ec29de9ba93` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
 ## Home Screen Tile Manager
