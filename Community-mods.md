@@ -62,18 +62,18 @@ Choose what each button's press and hold do: a CarPlay or Android Auto screen or
 
 ## Gen5W Split Screen Blocker
 
-Removes the right-hand split screen and its slide-out tab from every screen. To turn it off: in HMG-API, open Mods, pick Gen5W Split Screen Blocker, switch it off and tap Apply changes. The split screen comes back at the next screen change, even if HMG-API shows Restart needed. To turn it back on: switch it on, tap Apply changes, then tap Restart unit. Runs only on the software builds it was checked on \(Ioniq 6 and Kia US 260507\); on any other build it changes nothing.
+Removes the right-hand split screen, its slide-out tab and its pop-ups from every screen, including over CarPlay and Android Auto. To turn it off: in HMG-API, open Mods, pick Gen5W Split Screen Blocker, switch it off and tap Apply changes. The split screen comes back at the next screen change, even if HMG-API shows Restart needed. To turn it back on: switch it on, tap Apply changes, then tap Restart unit. Finds what it needs in each car's own split-screen app, so it isn't tied to one car or software version; anything it can't find on a car is left alone and named in its log.
 
 | | |
 |---|---|
 | By | DeFlight, LLC |
-| Version | 1.1.0 |
+| Version | 1.2.0 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.0.0 |
 | License | MIT |
 | Repository | <https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker> |
-| Download | [gen5w-split-screen-blocker-1.1.0.zip](<https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker/releases/download/V1.1.0/gen5w-split-screen-blocker-v1.1.0.zip>) |
-| SHA-256 | `3007871421620156475d958bc926353e15f86789508e21b41fa64ec29de9ba93` |
+| Download | [gen5w-split-screen-blocker-1.2.0.zip](<https://github.com/DeFlight/hmgapi-gen5w-split-screen-blocker/releases/download/V1.2.0/gen5w-split-screen-blocker-v1.2.0.zip>) |
+| SHA-256 | `2f7893a524c6988e0d96a61133f2016739f7412108dec5c475a0cccb5f3e7ea1` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
 ## Home Screen Tile Manager
