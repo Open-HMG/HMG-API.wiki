@@ -28,6 +28,22 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 | SHA-256 | `e5ff1bcaf300f8b39debb877098e5b46d01235c497ee0551a5f7ba0dd095fe01` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
+## Battery Watchdog
+
+Keeps an eye on the 12V battery: logs its charge on every drive, shows drives and parked drops, and warns on the car's screen when it runs low or drains fast. Read-only: it never sends anything to the car.
+
+| | |
+|---|---|
+| By | zpoon |
+| Version | 0.8.0 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.1.0 |
+| License | MIT |
+| Repository | <https://github.com/zpoon/gen5w-BatteryWatchdog> |
+| Download | [battery-watchdog-0.8.0.zip](<https://github.com/zpoon/gen5w-BatteryWatchdog/releases/download/v0.8.0/battery-watchdog-0.8.0.zip>) |
+| SHA-256 | `1bd75b43e1260df5b3cc98c80040a3eeb9f99ca1cd61f4ca4ebec10cbdd8d728` |
+| Author key | `49624245-2eef-8b12-b385-823361d61309` |
+
 ## Comfort & Startup
 
 Automatic multi-tier cold-start seat & steering wheel warming, summer seat ventilation, Metric \(°C\) & Imperial \(°F\) vehicle unit support, automatic front-passenger occupancy & late-boarding detection, trim-aware seat option detection, rear seat policies, and startup notice dismissal.
