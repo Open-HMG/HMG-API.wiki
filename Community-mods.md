@@ -19,13 +19,13 @@ adb over USB and over the car's hotspot \(port 5555\), each on or off, applied r
 | | |
 |---|---|
 | By | VysseCodes |
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Cars | tcc803x head units |
 | HMG-API | \>=1.0.0 |
 | License | AGPL-3.0 |
 | Repository | <https://github.com/Open-HMG/hmgapi-adb> |
-| Download | [adb-1.0.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/adb-1.0.0.zip>) |
-| SHA-256 | `e5ff1bcaf300f8b39debb877098e5b46d01235c497ee0551a5f7ba0dd095fe01` |
+| Download | [adb-1.0.1.zip](<https://github.com/Open-HMG/hmgapi-adb/releases/download/v1.0.1/adb-1.0.1.zip>) |
+| SHA-256 | `04198ed3955a0ada9af913a1fcbe5c3c49103e4698b6f408be6f332358423041` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
 ## Battery Watchdog
@@ -131,13 +131,13 @@ Wireless CarPlay and Android Auto on the head unit's hotspot, with turn-by-turn 
 | | |
 |---|---|
 | By | VysseCodes |
-| Version | 2.1.0 |
-| Cars | CVEV, NEEV, NEEV23 · USA · 260507 · needs hmgapi.wifi; CVEV, NEEV · CAN · 260206 · needs hmgapi.wifi |
-| HMG-API | \>=1.0.0 |
+| Version | 2.2.0 |
+| Cars | CVEV, NEEV, NEEV23, NEEV23SE, CEEV, NQ5HEV · USA · 260507 · needs hmgapi.wifi; NEEV, NEEV23, NEEV23SE · USA · 260903 · needs hmgapi.wifi; NEEV · CAN · 260903 · needs hmgapi.wifi; CVEV, NEEV · CAN · 260206 · needs hmgapi.wifi; CEEV · CAN · 260206 · needs hmgapi.wifi; CEEV · USA · 260903 · needs hmgapi.wifi; CEEV · CAN · 260903 · needs hmgapi.wifi; CN7NPE · USA · 260903 · needs hmgapi.wifi; AEPEEV, AEPEHEV, AEPEPHEV, CN7, CN723, CN7HEV, CN7HEV23, DN8, DN822, DN822HEV, DN823, DN823HEV, DN8HEV, JSN, LX2, OSEV, OSPE, OSPE23, QX21, TM23, TMFL, TMHEV, TMHEV23, TMPHEV, TMPHEV23 · USA · 260507 · needs hmgapi.wifi; AEPEEV, AEPEHEV, AEPEPHEV, CN7, CN723, CN7HEV, CN7HEV23, DN8, DN822, DN822HEV, DN823, DN823HEV, DN8HEV, JSN, LX2, OSEV, OSPE, OSPE23, QX21, TM23, TMFL, TMHEV, TMHEV23, TMPHEV, TMPHEV23 · CAN · 260206 · needs hmgapi.wifi; AEPEEV, AEPEHEV, AEPEPHEV, CN7, CN723, CN7HEV, CN7HEV23, DN8, DN822, DN822HEV, DN823, DN823HEV, DN8HEV, JSN, LX2, OSEV, OSPE, OSPE23, QX21, TM23, TMFL, TMHEV, TMHEV23, TMPHEV, TMPHEV23 · USA · 260903 · needs hmgapi.wifi; AEPEEV, AEPEHEV, AEPEPHEV, CN7, CN723, CN7HEV, CN7HEV23, DN8, DN822, DN822HEV, DN823, DN823HEV, DN8HEV, JSN, LX2, OSEV, OSPE, OSPE23, QX21, TM23, TMFL, TMHEV, TMHEV23, TMPHEV, TMPHEV23 · CAN · 260903 · needs hmgapi.wifi; CKPE, CKPE23, DE20EV, DE22EV, DE22HEV, DE22PHEV, DEPEHEV, DEPEPHEV, DL3, DL322, MQ4, MQ422, MQ422HEV, MQ4HEV, MQ4PHEV, ON, ON22, SK3, SK322, SK3EV, SK3EV22, SP2, SP222, YGPE · USA · 260507 · needs hmgapi.wifi; CKPE, DE20EV, DE22EV, DE22HEV, DE22PHEV, DEPEHEV, DEPEPHEV, DL322, DL3, MQ422, MQ422HEV, MQ4, MQ4HEV, MQ4PHEV, ON22, ON, SK322, SK3, SK3EV22, SK3EV, SP222, SP2, YGPE · CAN · 260206 · needs hmgapi.wifi; CKPE, CKPE22, DE20EV, DE22EV, DE22HEV, DE22PHEV, DEEVPBV, DEPEHEV, DEPEPHEV, DL3, DL322, DL3HEV, DL3HEV22, HMPE2, JAPE, JAPE22, MQ4, MQ422, MQ422HEV, MQ4HEV, ON, SK3, SK321, SK3EV, SK3EV21, SK3EV22, SP2, SP221, SP222, TAM, TAM22, YGPE, YGPEHEV · KOR · 260902 · needs hmgapi.wifi; CEEV · USA · 260206 · needs hmgapi.wifi; CN7PE · USA · 260507 · needs hmgapi.wifi; BDPE, KA4, NQ5, NQ5HEV, NQ5PHEV, ONPE, SG2EV, SG2HEV, SG2PHEV, SK3EPE, SK3PE, SP2PE · CAN · 260206 · needs hmgapi.wifi |
+| HMG-API | \>=1.1.0 |
 | License | AGPL-3.0 |
 | Repository | <https://github.com/Open-HMG/hmgapi-wireless-cp-aa> |
-| Download | [wireless-carplay-aa-2.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/wireless-carplay-aa-2.1.0.zip>) |
-| SHA-256 | `07c0baee50362bb3b5ac7aafa6a46c39938479497ec28531c6f74ee3a2698446` |
+| Download | [wireless-carplay-aa-2.2.0.zip](<https://github.com/Open-HMG/hmgapi-wireless-cp-aa/releases/download/v2.2.0/wireless-carplay-aa-2.2.0.zip>) |
+| SHA-256 | `382ed2f40d96a0e20fb1be7535037295169ebbe68a5af3ff69049520a359b727` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
 ## Adding your mod
