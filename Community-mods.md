@@ -60,6 +60,22 @@ Automatic multi-tier cold-start seat & steering wheel warming, summer seat venti
 | SHA-256 | `80496cd34e42f43577f07498442e7e287f85bd407cf5e5cf867d930a63fa2e05` |
 | Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
 
+## Gen5W Basic Seat Comfort
+
+Each time the car starts, reads the outside temperature: at or below your heat temperature the front seat heat goes on with the steering wheel heat; at or above your cooling temperature the seat ventilation goes on; in between, nothing. Each has a level you pick: Low, Medium or High \(default High\). Steering wheel heat too and Passenger seat too, °F or °C, and what the seats and wheel are doing now and the outside temperature on its screen. Uses HMG-API's vehicle readings and seat commands \(allow them in the HMG-API app\). Open it from the Basic Seat Comfort tile in the app menu.
+
+| | |
+|---|---|
+| By | DeFlight, LLC |
+| Version | 1.2.4 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=1.0.0 |
+| License | MIT |
+| Repository | <https://github.com/DeFlight/gen5w-basic-seats-comfort> |
+| Download | [gen5w-basic-seats-comfort-1.2.4.zip](<https://github.com/DeFlight/gen5w-basic-seats-comfort/releases/download/V1.2.4/gen5w-basic-seats-comfort-v1.2.4.zip>) |
+| SHA-256 | `8fdad16dfcf05bbfcff0a63fde88bb73cd9f124f829a733fed64c6f4d66e43d6` |
+| Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
+
 ## Gen5W Button Mapper
 
 Choose what each button's press and hold do: a CarPlay or Android Auto screen or key, a car screen or any app on the car, the car's Home or Back, or Default \(what the car does\). MAP, NAV, MEDIA, RADIO, PHONE, SETUP, HOME, SEEK, TUNE, MODE, CALL, VOICE, MUTE, POI, CONNECT and the ☆ ★ buttons, whichever the car has. CarPlay and Android Auto choices work only while that phone is connected; otherwise the button does what the car does. Set it up from the Button Mapper tile in the app menu. Each of the car's profiles \(Profile 1, Profile 2, Guest\) has its own buttons and they switch with the car. Three presses of NAV within 1.5 s each still open NEMESIS Manager.
