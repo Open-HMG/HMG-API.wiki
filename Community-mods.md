@@ -140,6 +140,22 @@ Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
 | SHA-256 | `44b35831370faa87d2b561fe246878da61edff9bef5b957f1c2b3866417c4816` |
 | Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
 
+## Per-source volume
+
+Remember volume separately for each media source \(FM, AM, Bluetooth, Android Auto, CarPlay...\) on builds that link them to the same volume.
+
+| | |
+|---|---|
+| By | AMDHome |
+| Version | 1.0.0 |
+| Cars | any car HMG-API supports |
+| HMG-API | \>=0.1.0 |
+| License | AGPL-3.0 |
+| Repository | <https://github.com/AMDHome/hmgapi-per-source-volume> |
+| Download | [per-source-volume-1.0.0.zip](<https://github.com/AMDHome/hmgapi-per-source-volume/releases/download/v1.0.0/per-source-volume-1.0.0.zip>) |
+| SHA-256 | `bf7c4fd98107cf6ef7bf87773e17eccb6ce7f8669cc01fe876c7ff6015f6cef2` |
+| Author key | `654180e6-0ac7-8376-8912-fc9faa99378b` |
+
 ## Wireless CarPlay \+ Android Auto
 
 Wireless CarPlay and Android Auto on the head unit's hotspot, with turn-by-turn on the cluster and HUD.
