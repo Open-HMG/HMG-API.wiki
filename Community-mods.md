@@ -60,6 +60,38 @@ Automatic multi-tier cold-start seat & steering wheel warming, summer seat venti
 | SHA-256 | `80496cd34e42f43577f07498442e7e287f85bd407cf5e5cf867d930a63fa2e05` |
 | Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
 
+## EV routing for Android Auto \(E-GMP\)
+
+Needs the Wireless CarPlay \+ Android Auto mod. Google Maps EV routing: battery, charge curves, EV plugs, DC preconditioning. Built for E-GMP; other EVs learn over a few drives. The combined EV routing mod \(Android Auto and CarPlay in one\) comes as an update of this entry.
+
+| | |
+|---|---|
+| By | willemcvu, AwsomeFox |
+| Version | 0.8.4 |
+| Cars | NEEV, NEEV23, NEEV23SE, CVEV, CEEV, OSEV, SG2EV, SG225EV, DE20EV, DE22EV, DEEVPBV, SK3EV, SK3EV21, SK3EV22, AEPEEV |
+| HMG-API | \>=1.0.0 |
+| License | AGPL-3.0 |
+| Repository | <https://github.com/Open-HMG/projection-ev-routing> |
+| Download | [egmp-aa-ev-0.8.4.zip](<https://github.com/Open-HMG/projection-ev-routing/releases/download/v0.8.4/egmp-aa-ev-0.8.4.zip>) |
+| SHA-256 | `fa801c51b6faa1d77c85fa9ed9e3f242574047aa471b5dc13a8e05ab803b6271` |
+| Author key | `839375d3-8aea-884a-a9e9-c79964fe5d88` |
+
+## EV routing for Android Auto \(E-GMP\), standalone
+
+Wired or the car's own wireless Android Auto. Google Maps EV routing: battery, charge curves, EV plugs, DC preconditioning. Built for E-GMP; other EVs learn as they go. To move to the combined EV routing mod \(egmp-aa-ev, Android Auto and CarPlay in one\), remove this one first: the two can't be installed together.
+
+| | |
+|---|---|
+| By | willemcvu, AwsomeFox |
+| Version | 0.8.4 |
+| Cars | NEEV, NEEV23, NEEV23SE, CVEV, CEEV, OSEV, SG2EV, SG225EV, DE20EV, DE22EV, DEEVPBV, SK3EV, SK3EV21, SK3EV22, AEPEEV |
+| HMG-API | \>=1.0.0 |
+| License | AGPL-3.0 |
+| Repository | <https://github.com/Open-HMG/projection-ev-routing> |
+| Download | [egmp-aa-ev-standalone-0.8.4.zip](<https://github.com/Open-HMG/projection-ev-routing/releases/download/v0.8.4/egmp-aa-ev-standalone-0.8.4.zip>) |
+| SHA-256 | `82799a6936a6ce7973a0f5b48186b9d45e140ba50d51123eceb84f1e084f7976` |
+| Author key | `839375d3-8aea-884a-a9e9-c79964fe5d88` |
+
 ## Gen5W Basic Seat Comfort
 
 Each time the car starts, reads the outside temperature: at or below your heat temperature the front seat heat goes on with the steering wheel heat; at or above your cooling temperature the seat ventilation goes on; in between, nothing. Each has a level you pick: Low, Medium or High \(default High\). Steering wheel heat too and Passenger seat too, °F or °C, and what the seats and wheel are doing now and the outside temperature on its screen. Uses HMG-API's vehicle readings and seat commands \(allow them in the HMG-API app\). Open it from the Basic Seat Comfort tile in the app menu.
