@@ -115,13 +115,13 @@ Choose what each button's press and hold do: a CarPlay or Android Auto screen or
 | | |
 |---|---|
 | By | DeFlight, LLC |
-| Version | 1.3.5 |
+| Version | 1.3.6 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.0.0 |
 | License | MIT |
 | Repository | <https://github.com/DeFlight/gen5w-button-mapper> |
-| Download | [gen5w-button-mapper-1.3.5.zip](<https://github.com/DeFlight/gen5w-button-mapper/releases/download/V1.3.5/gen5w-button-mapper-v1.3.5.zip>) |
-| SHA-256 | `dbd8918061df86a3cfbd3bfb2919401c58a7c598e6c7286b05139aa984362c00` |
+| Download | [gen5w-button-mapper-1.3.6.zip](<https://github.com/DeFlight/gen5w-button-mapper/releases/download/V1.3.6/gen5w-button-mapper-v1.3.6.zip>) |
+| SHA-256 | `79011a429128eb36aa19abce0d003106ea61f20e36310589e389398d836dca29` |
 | Author key | `f1154a64-b4d2-81b9-b45c-e791b3200a46` |
 
 ## Gen5W Split Screen Blocker
