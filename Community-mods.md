@@ -165,7 +165,7 @@ Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
 | By | VysseCodes |
 | Version | 1.1.0 |
 | Cars | any car HMG-API supports |
-| HMG-API | \>=0.1.0 |
+| HMG-API | \>=0.1.0 \<1.2.0 |
 | License | AGPL-3.0 |
 | Repository | <https://github.com/Open-HMG/hmgapi-nemesis-shortcut> |
 | Download | [nemesis-shortcut-1.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/nemesis-shortcut-1.1.0.zip>) |
