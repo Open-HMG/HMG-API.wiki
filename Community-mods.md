@@ -156,22 +156,6 @@ Show or hide stock system apps and mod packages on the Gen5W home screen and men
 | SHA-256 | `2f5329152d874fedee9a9c537cc141e6f8f31a5653458fc01a684161f6ad4ea2` |
 | Author key | `28ad71e0-07c0-8e61-8bf3-380cc71f9280` |
 
-## NEMESIS in the app menu
-
-Adds NEMESIS Manager to the all-apps menu, and offers it as a star key action.
-
-| | |
-|---|---|
-| By | VysseCodes |
-| Version | 1.1.0 |
-| Cars | any car HMG-API supports |
-| HMG-API | \>=0.1.0 \<1.2.0 |
-| License | AGPL-3.0 |
-| Repository | <https://github.com/Open-HMG/hmgapi-nemesis-shortcut> |
-| Download | [nemesis-shortcut-1.1.0.zip](<https://github.com/Open-HMG/HMG-API/releases/download/v1.0.2/nemesis-shortcut-1.1.0.zip>) |
-| SHA-256 | `44b35831370faa87d2b561fe246878da61edff9bef5b957f1c2b3866417c4816` |
-| Author key | `7251ce71-a146-8a1e-958b-dbffc6af7359` |
-
 ## Per-source volume
 
 Remember volume separately for each media source \(FM, AM, Bluetooth, Android Auto, CarPlay...\) on builds that link them to the same volume.
