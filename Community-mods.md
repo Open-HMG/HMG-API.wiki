@@ -35,13 +35,13 @@ Keeps an eye on the 12V battery: logs its charge on every drive, shows drives an
 | | |
 |---|---|
 | By | zpoon |
-| Version | 0.8.0 |
+| Version | 0.8.1 |
 | Cars | any car HMG-API supports |
 | HMG-API | \>=1.1.0 |
 | License | MIT |
 | Repository | <https://github.com/zpoon/gen5w-BatteryWatchdog> |
-| Download | [battery-watchdog-0.8.0.zip](<https://github.com/zpoon/gen5w-BatteryWatchdog/releases/download/v0.8.0/battery-watchdog-0.8.0.zip>) |
-| SHA-256 | `1bd75b43e1260df5b3cc98c80040a3eeb9f99ca1cd61f4ca4ebec10cbdd8d728` |
+| Download | [battery-watchdog-0.8.1.zip](<https://github.com/zpoon/gen5w-BatteryWatchdog/releases/download/v0.8.1/battery-watchdog-0.8.1.zip>) |
+| SHA-256 | `bd771ef072a09845a06f25b20a7af4d10c82b63e6910cb4d809278db2dcda424` |
 | Author key | `49624245-2eef-8b12-b385-823361d61309` |
 
 ## Comfort & Startup
